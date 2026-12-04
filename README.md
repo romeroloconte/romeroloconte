@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[Portfolio](https://romeroloconte.com) · [Projects](https://romeroloconte.com/confidential_projects) · [LinkedIn](https://www.linkedin.com/in/romeroloconte/) · [Figma](https://www.figma.com/@romeroloconte) ·
+[Portfolio](https://romeroloconte.com) · [Projects](https://romeroloconte.com/confidential_projects) · [LinkedIn](https://www.linkedin.com/in/romeroloconte/) · [Figma](https://www.figma.com/@romeroloconte) 
 
 UX/UI & Design Systems Designer based in Valencia, Spain.
 6+ years in digital products, mainly banking, plus logistics and retail.
