@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-[Portfolio](https://romeroloconte.com) 
+[www.romeroloconte.com](https://romeroloconte.com) 
 
 UX/UI & Design Systems Designer based in Valencia, Spain.
 6+ years in digital products, mainly banking, plus logistics and retail.
