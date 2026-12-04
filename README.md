@@ -5,10 +5,10 @@
   </picture>
 </a>
 
-[www.romeroloconte.com](https://romeroloconte.com) 
 
 UX/UI & Design Systems Designer based in Valencia, Spain.
 6+ years in digital products, mainly banking, plus logistics and retail.
+
 
 #### What I work on
 - **Design systems:** tokens, libraries, multi-brand, component lifecycle
